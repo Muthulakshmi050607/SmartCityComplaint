@@ -1,0 +1,43 @@
+complaint_text,department,priority
+"No water supply in our street since yesterday",Water Supply,HIGH
+"Huge potholes on the main road",Roads & Potholes,MEDIUM
+"Garbage hasn't been collected for five days",Sanitation & Garbage,MEDIUM
+"Street lights are not working",Street Lighting,LOW
+"There is a live wire near the road",Electricity / Power,HIGH
+"Drain is overflowing near our house",Drainage,HIGH
+"Water supply is irregular in our area",Water Supply,MEDIUM
+"There is a large pothole near the school",Roads & Potholes,HIGH
+"Garbage is piling up near the bus stop",Sanitation & Garbage,MEDIUM
+"Street lights are flickering",Street Lighting,LOW
+"An electric pole has fallen on the road",Electricity / Power,HIGH
+"Drain water is entering our house",Drainage,HIGH
+"No water in our locality for three days",Water Supply,HIGH
+"Water pressure is very low in our area",Water Supply,MEDIUM
+"Water pipe is leaking near our street",Water Supply,MEDIUM
+"Water supply has stopped completely",Water Supply,HIGH
+"Dirty water is coming from our taps",Water Supply,HIGH
+"Road is damaged near the market",Roads & Potholes,MEDIUM
+"Deep potholes are causing accidents",Roads & Potholes,HIGH
+"The road surface is cracked",Roads & Potholes,LOW
+"Road repair work is incomplete",Roads & Potholes,MEDIUM
+"Several potholes are present on our street",Roads & Potholes,MEDIUM
+"Garbage bins are overflowing",Sanitation & Garbage,MEDIUM
+"Garbage has not been collected for a week",Sanitation & Garbage,HIGH
+"Bad smell from garbage near our house",Sanitation & Garbage,MEDIUM
+"Garbage is scattered all over the street",Sanitation & Garbage,MEDIUM
+"Public dustbins are not being emptied",Sanitation & Garbage,LOW
+"Street lights are completely broken",Street Lighting,MEDIUM
+"Street lights are not working at night",Street Lighting,MEDIUM
+"The street is very dark due to faulty lights",Street Lighting,MEDIUM
+"Street light pole is damaged and leaning",Street Lighting,HIGH
+"Street lights are flickering continuously",Street Lighting,LOW
+"Electric wires are hanging dangerously",Electricity / Power,HIGH
+"Power supply is interrupted in our area",Electricity / Power,MEDIUM
+"An electric transformer is making sparks",Electricity / Power,HIGH
+"Power lines are damaged near our house",Electricity / Power,HIGH
+"There is no electricity in our street",Electricity / Power,MEDIUM
+"Drainage water is overflowing onto the road",Drainage,HIGH
+"Blocked drainage is causing water stagnation",Drainage,MEDIUM
+"Drain water is producing a bad smell",Drainage,MEDIUM
+"The drainage system is completely blocked",Drainage,HIGH
+"Rainwater is not draining from the street",Drainage,MEDIUM
